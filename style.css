@@ -31,6 +31,7 @@ body {
   padding: 28px 16px 18px 16px;
   text-align: center;
   position: relative;
+  overflow: hidden;
 }
 .quarter-circle {
   position: absolute;
@@ -44,6 +45,7 @@ body {
   border-top-right-radius: 0;
   border-bottom-left-radius: 0;
   z-index: 1;
+  overflow: hidden;
 }
 
 
